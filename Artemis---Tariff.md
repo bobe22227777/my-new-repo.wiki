@@ -25,6 +25,21 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ----------------------
 ## Fare section
    
+## Parameters in the General section 
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
+* Fare Calculation Rule - Radio buttons that choose either International Rule or LCC Rule.
+* Fare Pattern - Radio buttons that choose either Date or Season Code.
+* Fare configuration - Table that sets the booking class and rate based on the date range.
+e.g., You can set Adult/Child/Infant as separate taps.　　　　　 　　
+Select the dates range "Date From" and "Date to."　　　　　　　 
+You can input the booking class and how much the rate will be.　　　　　　　
+You can also set the airfare for children and infants as a percentage of the adult fare.　　　　　
+　　
+
+     
+ 
+
+   
   
   
       
