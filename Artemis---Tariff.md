@@ -25,7 +25,7 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ----------------------
 ## Fare section
    
-## Parameters in the General section 
+## Parameters in the Fare section 
 * Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
 * Fare Calculation Rule - Radio buttons that choose either International Rule or LCC Rule.
 * Fare Pattern - Radio buttons that choose either Date or Season Code.
@@ -38,7 +38,7 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ----------------------
 ## On-Day section
 
-## Parameters in the General section 
+## Parameters in the On-day section 
 * Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
 * Going on-day - Checkbox for going on-day. Need to check the details later.
 * Going On-day configuration - Table configures additional charges for a specific date. 
@@ -93,7 +93,12 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 
 ## Parameters in the Cover city charge section 
 * Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
-* Add-on configuration - The table configures details of the Add-on 
+* Cover city charge configuration - The table configures details of the Cover city charge
+##### e.g., You can Add cities and set cover city charge for ADT/CHD/INF.
+##### You can add multiple settings to click   **+**   button.
+##### You can also set the sector charge for children and infants as a percentage of the adult fare.
+
+
 
 　
 　　　　
