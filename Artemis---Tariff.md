@@ -66,16 +66,34 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ## Parameters in the Sector charge section  
 * Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
 * Airline - Dropdown that configures airline.
-* Sector charge configuration - Table configures details of the sector charge
+* Sector charge configuration - The table configures details of the sector charge
 ##### e.g., You can set Adult/Child/Infant as separate taps.
 ##### Able to add origin and destination.
 ##### Able to configure booking class and sector charges.
 ##### You can add multiple settings to click   **+**   button.
 ##### You can delete settings to click  **-** button 
 ##### You can also set the sector charge for children and infants as a percentage of the adult fare.  
+------------------------------------
+## Add-on section     
+##### Definition of Add-on - HIS's commission setting.
 
+## Parameters in the Add-on section 
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
+* Airline - Dropdown that configures airline for Add-on charges. 
+* Add-on configuration - The table configures details of the Add-on 
+##### e.g., You can set Adult/Child/Infant as separate taps.
+##### Able to add origin and destination.
+##### Able to configure booking class and Add-on charges.
+##### You can add multiple settings to click   **+**   button.
+##### You can delete settings to click  **-** button 
+##### You can also set the sector charge for children and infants as a percentage of the adult fare. 
+-----------------------------------------------
+## Cover City Charge
+##### Definition of the cover city - Some cities require charge City charges like tax when you pass through your itinerary.
 
-
+## Parameters in the Cover city charge section 
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
+* Add-on configuration - The table configures details of the Add-on 
 
 　
 　　　　
