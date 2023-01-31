@@ -58,7 +58,7 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ##### You can put on-day charge. 
 ##### You can add multiple settings to click   **+**   button.
 ##### You can delete settings to click  **-** button 
-##### You can also set the airfare for children and infants as a percentage of the adult fare.      
+##### You can also set the on-day charge for children and infants as a percentage of the adult fare.      
 ----------------------
 ## Sector charge section     
 ##### Definition of the sector - The section from a flight's departure until it stops at another location. The same meaning as leg. 
@@ -68,14 +68,11 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 * Airline - Dropdown that configures airline.
 * Sector charge configuration - Table configures details of the sector charge
 ##### e.g., You can set Adult/Child/Infant as separate taps.
-##### Select the dates range "Date From" and "Date to."
-##### Select DOW from Monday to Sunday　
-##### You can choose date apply on on-day charge from Date applied dropdown.
-##### You can put on-day charge. 
+##### Able to add origin and destination.
+##### Able to configure booking class and sector charges.
 ##### You can add multiple settings to click   **+**   button.
 ##### You can delete settings to click  **-** button 
-##### You can also set the airfare for children and infants as a percentage of the adult fare.   
-
+##### You can also set the sector charge for children and infants as a percentage of the adult fare.  
 
 
 
