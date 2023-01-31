@@ -49,7 +49,7 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ##### You can add multiple settings to click   **+**   button.
 ##### You can delete settings to click  **-** button 
 ##### You can also set the airfare for children and infants as a percentage of the adult fare.
-*Return on-day - Checkbox for return on-day. It seems that this sets additional charges on the return trips. Need to check the details later.
+*Return on-day - Checkbox for return on-day. It seems that this sets additional charges on the return trips. Need to check the details later.        
 *Return on-day configuration - Table configures additional charges for a specific date. 
 ##### e.g., You can set Adult/Child/Infant as separate taps.
 ##### Select the dates range "Date From" and "Date to."
@@ -58,7 +58,25 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ##### You can put on-day charge. 
 ##### You can add multiple settings to click   **+**   button.
 ##### You can delete settings to click  **-** button 
-##### You can also set the airfare for children and infants as a percentage of the adult fare.
+##### You can also set the airfare for children and infants as a percentage of the adult fare.      
+----------------------
+## Sector charge section     
+##### Definition of the sector - The section from a flight's departure until it stops at another location. The same meaning as leg. 
+
+## Parameters in the Sector charge section  
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
+* Airline - Dropdown that configures airline.
+* Sector charge configuration - Table configures details of the sector charge
+##### e.g., You can set Adult/Child/Infant as separate taps.
+##### Select the dates range "Date From" and "Date to."
+##### Select DOW from Monday to Sunday　
+##### You can choose date apply on on-day charge from Date applied dropdown.
+##### You can put on-day charge. 
+##### You can add multiple settings to click   **+**   button.
+##### You can delete settings to click  **-** button 
+##### You can also set the airfare for children and infants as a percentage of the adult fare.   
+
+
 
 
 
