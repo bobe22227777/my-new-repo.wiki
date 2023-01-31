@@ -20,7 +20,11 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 * Booking Start Date - Set the range of the booking date. It has dd-mm-yyyy input format, appears a calendar to choose a date.  
 * Booking End Date -  Set the range of the booking date. It has dd-mm-yyyy input format, appears a calendar to choose a date.
 * Status - Radio button to choose Active or Inactive status. e.g., if you don't want to use tariff, you can set the status as inactive. The fate will be inactivated. 
-  
+* Remarks - Memo. Free text format. 
+* Evidence - You can upload the evidence of fare agreement with suppliers such as PDF, word files, etc.
+----------------------
+## Fare section
+   
   
   
       
