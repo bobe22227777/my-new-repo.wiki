@@ -28,45 +28,45 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ## Parameters in the Fare section 
 * __Currency__ - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
 * __Fare Calculation Rule__ - Radio buttons that choose either International Rule or LCC Rule.
-* Fare Pattern - Radio buttons that choose either Date or Season Code.
-* Fare configuration - Table that sets the booking class and rate based on the date range.
-##### e.g., You can set Adult/Child/Infant as separate taps.
-##### Select the dates range "Date From" and "Date to."
-##### You can input the booking class and how much the rate will be.　
-##### You can also set the airfare for children and infants as a percentage of the adult fare.
-##### You can add multiple booking classes and airfare if you click   **+**   button.
+* __Fare Pattern__ - Radio buttons that choose either Date or Season Code.
+* __Fare configuration__ - Table that sets the booking class and rate based on the date range.
+  * You can set Adult/Child/Infant as separate taps.
+  * Select the dates range "Date From" and "Date to."
+  * You can input the booking class and how much the rate will be.　
+  * You can also set the airfare for children and infants as a percentage of the adult fare.
+  * You can add multiple booking classes and airfare if you click   **+**   button.
 ----------------------
 ## On-Day section
 
 ## Parameters in the On-day section 
-* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
-* Going on-day - Checkbox for going on-day. Need to check the details later.
-* Going On-day configuration - Table configures additional charges for a specific date. 
-##### e.g., You can set Adult/Child/Infant as separate taps.
-##### Select the dates range "Date From" and "Date to."
-##### Select DOW from Monday to Sunday　
-##### You can put on-day charge. 
-##### You can add multiple settings to click   **+**   button.
-##### You can delete settings to click  **-** button 
-##### You can also set the airfare for children and infants as a percentage of the adult fare.
+* __Currency__ - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
+* __Going on-day__ - Checkbox for going on-day. Need to check the details later.
+* __Going On-day configuration__ - Table configures additional charges for a specific date. 
+  * e.g., You can set Adult/Child/Infant as separate taps.
+  * Select the dates range "Date From" and "Date to."
+  * Select DOW from Monday to Sunday　
+  * You can put on-day charge. 
+  * You can add multiple settings to click   **+**   button.
+  * You can delete settings to click  **-** button 
+  * You can also set the airfare for children and infants as a percentage of the adult fare.
 *Return on-day - Checkbox for return on-day. It seems that this sets additional charges on the return trips. Need to check the details later.        
 *Return on-day configuration - Table configures additional charges for a specific date. 
-##### e.g., You can set Adult/Child/Infant as separate taps.
-##### Select the dates range "Date From" and "Date to."
-##### Select DOW from Monday to Sunday　
-##### You can choose date apply on on-day charge from Date applied dropdown.
-##### You can put on-day charge. 
-##### You can add multiple settings to click   **+**   button.
-##### You can delete settings to click  **-** button 
-##### You can also set the on-day charge for children and infants as a percentage of the adult fare.      
+  * e.g., You can set Adult/Child/Infant as separate taps.
+  * Select the dates range "Date From" and "Date to."
+  * Select DOW from Monday to Sunday　
+  * You can choose date apply on on-day charge from Date applied dropdown.
+  * You can put on-day charge. 
+  * You can add multiple settings to click   **+**   button.
+  * You can delete settings to click  **-** button 
+  * You can also set the on-day charge for children and infants as a percentage of the adult fare.      
 ----------------------
 ## Sector charge section     
 ##### Definition of the sector - The section from a flight's departure until it stops at another location. The same meaning as leg. 
 
 ## Parameters in the Sector charge section  
-* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
-* Airline - Dropdown that configures airline.
-* Sector charge configuration - The table configures details of the sector charge
+* __Currency__ - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
+* __Airline__ - Dropdown that configures airline.
+* __Sector charge configuration__ - The table configures details of the sector charge
 ##### e.g., You can set Adult/Child/Infant as separate taps.
 ##### Able to add origin and destination.
 ##### Able to configure booking class and sector charges.
