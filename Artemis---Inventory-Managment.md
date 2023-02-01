@@ -39,6 +39,8 @@
     * Physical Capacity - You can put the number of seats
     * Release Days - The date on which the seats specified in Physical Capacity will be available for sale. Calculate and enter the number of days before departure. For example, if sales begin 28 days before departure, enter 28.
     * Excluding weekends & Holidays - You can exclude weekends and holidays when you put the calculated number in release days if you check this.
+>
+>
 
 
  
