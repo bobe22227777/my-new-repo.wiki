@@ -139,7 +139,30 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ## Black Out
 ##### Definition of the Black out - Specific dates when rates will not be sold. 
 
-　
+## Parameters in the Black out
+* Radio buttons to configure whether it is going or returning way. 
+* Configuration of Booking class with text form. You can put the booking class
+* You can set the Date range for a blackout as a calendar from.
+* Dropdown to configure Arrival at Rogin/XX/XX/XX as of now. 
+##### You can add multiple settings to click   **+**   button.
+-------------------------------------------------
+## Ticketing Limit
+check details later
+
+----------------------------------------------------
+## Change
+##### Usage of change section - configuring rules between employees
+
+## Parameters in the Black out 
+* Radio buttons to configure whether it is enabled or disabled.
+* Free text format to communicate other employees.
+
+---------------------------------------------------
+Cancel
+
+## Parameters in the Cancel section
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
+* Radio buttons to configure whether it is refundable or Non-refundable. 　
 　　　　
 　　
 
