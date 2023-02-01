@@ -158,7 +158,7 @@ check details later
 * Free text format to communicate other employees.
 
 ---------------------------------------------------
-Cancel
+## Cancel
 
 ## Parameters in the Cancel section
 * Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
