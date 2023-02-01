@@ -164,10 +164,14 @@ Cancel
 * Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
 * Radio buttons to configure whether it is refundable or Non-refundable.
 * Booking Class - you can put booking class here
-* Cancel configuration - The table configures details of the cancellation. Also, You can set the Cancellation Charge accordingly for before and after departures. 
-##### e.g., You can set cases Add cities and set the specific flight charge for ADT/CHD/INF as separate tabs. 　
-　　　　
-　　
+* Cancel configuration - The table configures cancellation policies and charge details. Also, You can set it accordingly for before and after departures. 
+##### e.g., If you want to set a policy that 50% of cancellation fee before 3 days of departure.  You can put number "3" in the before departure table and put the amount of the cancellation charge.
+##### e.g., If you want to set a policy after departure, you can set it as two different cases separately. 
+##### 1. Contact - Customer contact wherever flight ticket-related places(the airline, HIS etc) and notify to cancel the ticket after departure.
+##### 2. No Show - Customer didn't show up at the airport and never contact. 
+##### You can also set the cancellation charge for children and infants as a percentage of the adult fare.
+　
+　
 
      
  
