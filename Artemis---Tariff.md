@@ -174,19 +174,20 @@ check details later
 ## Route
 
 ## Parameters in the Route section　
-* Origin - Dropdown to add departure city. You can set it via a template.
-* Connect - Dropdown to add transfer city for transfers. You can set it via a template. Also, you can add more cities through  ** + ** button.   
-* Destination - Dropdown to add Arrival(destination) city. You can set it via a template. 
+* Origin - Dropdown to add departure city. You can set it via a template to add multiple cities at once..
+* Connect - Dropdown to add transfer city for transfers. You can set it via a template to add multiple cities at once.. Also, you can add more cities through  ** + ** button.   
+* Destination - Dropdown to add Arrival(destination) city. You can set it via a template to add multiple cities at once.. 
 * Max connection - The number of transfers you can put here.
 * International booking class/Onto booking class - need to check later.
 ---------------------------------------------------------------
 ## Open Jaw
-##### Definition of the open jaw - open-jaw flights are a variation on multi-city flights. For example, an open-jaw itinerary could go from NYC to London, and then from Paris back to NYC. Open-jaw flights allow travelers to see two destinations in one trip without backtracking to the initial destination to catch their flight home. There are similar cases called double open jaw, and destination open jaw. 
+##### Definition of the open jaw - open-jaw flights are variations on multi-city flights. For example, an open-jaw itinerary could go from NYC to London, and then from Paris back to NYC. Open-jaw flights allow travelers to see two destinations in one trip without backtracking to the initial destination to catch their flight home. There are similar cases called double open jaw, and destination open jaw. 
 
 ## Parameters in the Open jaw section
-* Origin - Dropdown to add departure city. You can set it via a template.
-* Destination Grop - Dropdown to add destination city. You can set it via a template to manage multiple cities as a group.
+* Origin - Dropdown to add departure city. You can set it via a template to add multiple cities at once.
+* Destination Grop - Dropdown to add destination city. You can set it via a template to add multiple cities at once.
 --------------------------------------------------------------
+
 
 
 
