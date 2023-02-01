@@ -4,16 +4,29 @@
 ## Create Inventory   
 *You can choose Real or Dummy inventory with the radio button.          
 Real - Creating actual existing seats inventory agreed upon with suppliers.          
-Dummy - Creating dummy inventory for long-term use before actual agreement based on trust with suppliers.           
+Dummy - Creating dummy inventory for long-term use before actual agreement based on trust and assumption with suppliers.           
 System users can create Block ID and link it with a dummy inventory after an actual agreement.
 
 ## Parameters in the Create inventory section
 * Carrier Code - Dropdown that configures carrier code.
-* Supplier Code - Dropdown that configures supplier code. what is difference from carrier code? Check this later. 
+* Supplier Code - Dropdown that configures supplier code. What is the difference between carrier code? Check this later. 
 * Cabin Class - Dropdown that configures cabin class as Economy/Premium Economy/Business/First. 
-* Reservation GDS -  
-* Trip type - Radio button to choose One way or Round trip.
-* PAX Type Exclusive - Dropdown that sets the specific condition in fares. You can choose Youth/Student/Student Studying Abroad/Nationality as of now.
+* Reservation GDS - Dropdown that configures GDS used for booking.   
+* Trip type - Dropdown that configures Round-trip/One-way/Pattern.
+* Flight Infor - Table configures inventory details as below. 
+##### Trip type - Automatically select the same trip type that you specified in the trip type parameter.
+##### Day - you can put day details. e.g. first day of flight, you can put as 0.  Need to check more details later
+##### Segment No. - Text form to configure segment number.
+##### Flight No. - Text form to configure segment number.
+##### Origin - Dropdown that configures origin city.
+##### Destination - Dropdown that configures destination city.
+##### Next day Arrival - If the arrival date is different from the departure date, you can select -1/0/1/2. 
+##### Add row - you can add a row to put more flight details.
+* Selling Data Range - Calendar form to set the date range for sale. 
+
+
+
+
 e.g., If you choose a student, this tariff will be shown only for students. 
 * Nationality - Dropdown to specify nationality. You can choose Iceland/India/Japan/Korea for now.
 e.g., If you choose Indian, this fare will not be shown other than Indian. 
