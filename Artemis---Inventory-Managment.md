@@ -2,17 +2,16 @@
 ### Inventory Management is Artemis's module that maintains seat inventory.
 -------------------
 ## Create Inventory   
-*You can choose Real or Dummy inventory with the radio button.
-Real - Creating actual existing seats inventory agreed upon with suppliers.
-Dummy - Creating dummy inventory for long-term use before actual agreement based on trust with suppliers. 
+*You can choose Real or Dummy inventory with the radio button.          
+Real - Creating actual existing seats inventory agreed upon with suppliers.          
+Dummy - Creating dummy inventory for long-term use before actual agreement based on trust with suppliers.           
 System users can create Block ID and link it with a dummy inventory after an actual agreement.
 
 ## Parameters in the Create inventory section
 * Carrier Code - Dropdown that configures carrier code.
 * Supplier Code - Dropdown that configures supplier code. what is difference from carrier code? Check this later. 
-* Tariff Category - Dropdown that categorizes as Draft/Any/Final mode. e.g., if you save a tariff as the final mode, it will be considered as the final version of the tariff.
-* Cabin Class - Dropdown that configures cabin class. You can choose economy/Premium Economy/Business/First class as of now. 
-* Ticketing POS - POS means the point of sales. The dropdown configures which sales office(EIHON in ASIS system). You can choose Kanto/Fukuoka/Nagoya/Osaka as of now.
+* Cabin Class - Dropdown that configures cabin class as Economy/Premium Economy/Business/First. 
+* Reservation GDS -  
 * Trip type - Radio button to choose One way or Round trip.
 * PAX Type Exclusive - Dropdown that sets the specific condition in fares. You can choose Youth/Student/Student Studying Abroad/Nationality as of now.
 e.g., If you choose a student, this tariff will be shown only for students. 
