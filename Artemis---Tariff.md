@@ -185,8 +185,9 @@ check details later
 
 ## Parameters in the Open jaw section
 * Origin - Dropdown to add departure city. You can set it via a template.
-* Destination Grop - Dropdown to add destination city. You can set it via a template so that you manage multiple cities as a group.
+* Destination Grop - Dropdown to add destination city. You can set it via a template to manage multiple cities as a group.
 --------------------------------------------------------------
+
 
 
 
