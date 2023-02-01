@@ -132,7 +132,12 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ##### You can add multiple settings to click   **+**   button.
 ##### You can also set the sector charge for children and infants as a percentage of the adult fare.
 -----------------------------------------------------
- 
+## Rule
+
+
+--------------------------------------------
+## Black Out
+##### Definition of the Black out - Specific dates when rates will not be sold. 
 
 　
 　　　　
