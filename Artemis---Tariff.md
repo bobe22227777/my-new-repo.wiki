@@ -162,7 +162,10 @@ Cancel
 
 ## Parameters in the Cancel section
 * Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
-* Radio buttons to configure whether it is refundable or Non-refundable. 　
+* Radio buttons to configure whether it is refundable or Non-refundable.
+* Booking Class - you can put booking class here
+* Cancel configuration - The table configures details of the cancellation. Also, You can set the Cancellation Charge accordingly for before and after departures. 
+##### e.g., You can set cases Add cities and set the specific flight charge for ADT/CHD/INF as separate tabs. 　
 　　　　
 　　
 
