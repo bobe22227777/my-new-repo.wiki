@@ -97,8 +97,42 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 ##### e.g., You can Add cities and set cover city charge for ADT/CHD/INF.
 ##### You can add multiple settings to click   **+**   button.
 ##### You can also set the sector charge for children and infants as a percentage of the adult fare.
+-----------------------------------------------
+## Specific Flight Charge
+##### Definition of the specific flight charge - Some flights require a charge when you use them.
 
+## Parameters in the Specific Flight Charge section 
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
+* Specific Flight Charge configuration - The table configures details of the Specific Flight Charge
+##### e.g., You can Add cities and set the specific flight charge for ADT/CHD/INF as separate tabs.
+##### You can set the date range as "Date from" and "Date to". 
+##### You can configure Flight numbers(flight numbers without carrier code) and Charges. 
+##### You can add multiple settings to click   **+**   button.
+##### You can also set the sector charge for children and infants as a percentage of the adult fare.
+-----------------------------------------------
+## Stopover Charge
+##### Definition of the Stopover charge - Charges for a short stay(usually more than 24 hours) in some place while your itinerary. 
 
+## Parameters in the Stopover charge section 
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
+* Stopover Charge configuration - The table configures details of the Stopover Charge.
+##### Radio buttons as Enable or Disable for stopover charge
+##### You can set the Time, ADT/CHD/INF
+##### You can add multiple settings to click   **+**   button.
+##### You can also set the sector charge for children and infants as a percentage of the adult fare.
+-----------------------------------------------------
+## BuyUp Charge
+##### Definition of the Buyup charge - charges to upgrade the seat.
+       
+## Parameters in the Buyup charge 
+* Currency - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee. 
+* Stopover Charge configuration - The table configures details of the Stopover Charge.
+##### Radio buttons as Enable or Disable for stopover charge
+##### You can set the Time, ADT/CHD/INF
+##### You can add multiple settings to click   **+**   button.
+##### You can also set the sector charge for children and infants as a percentage of the adult fare.
+-----------------------------------------------------
+ 
 
 　
 　　　　
