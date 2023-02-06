@@ -40,7 +40,7 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
 
 ## Parameters in the On-day section 
 * __Currency__ - Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee.
-* __Going on-day__ - Checkbox for going on-day. Need to check the details later.
+* __Going on-day__ - Checkbox for going on-day. It is kind of active/inactive flag for going on day section.
 * __Going On-day configuration__ - Table configures additional charges for a specific date. 
   * e.g., You can set Adult/Child/Infant as separate taps.
   * Select the dates range "Date From" and "Date to."
@@ -49,7 +49,7 @@ e.g., If you choose Indian, this fare will not be shown other than Indian.
   * You can add multiple settings to click   **+**   button.
   * You can delete settings to click  **-** button 
   * You can also set the airfare for children and infants as a percentage of the adult fare.
-* __Return on-day__ - Checkbox for return on-day. It seems that this sets additional charges on the return trips. Need to check the details later.        
+* __Return on-day__ - Checkbox for return on-day. It seems that this sets additional charges on the return trips for active/inactive flag.         
 * __Return on-day configuration__ - Table configures additional charges for a specific date. 
   * e.g., You can set Adult/Child/Infant as separate taps.
   * Select the dates range "Date From" and "Date to."
